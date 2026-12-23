@@ -268,6 +268,7 @@ document.addEventListener("DOMContentLoaded", () => {
             form_message: "Describe your current challenge, goal, or the area where you want greater impact",
             form_button:  "Request Your Consultation",
             form_note:    "We respond within one business day. All conversations are strictly confidential.",
+            form_privacy: "Your details are used only to reply to your message. The form is delivered by Web3Forms; nothing is sold or used for marketing.",
 
             footer_text_1: "Specialist Consulting · Revenue · Finance · Operations · Transformation",
             footer_rights: "All rights reserved.",
@@ -491,6 +492,7 @@ document.addEventListener("DOMContentLoaded", () => {
             form_message: "Descreva o seu desafio atual, objetivo ou a área onde quer maior impacto",
             form_button:  "Solicitar a Sua Consulta",
             form_note:    "Respondemos num prazo de um dia útil. Todas as conversas são estritamente confidenciais.",
+            form_privacy: "Os seus dados servem apenas para responder à sua mensagem. O formulário é entregue pelo Web3Forms; nada é vendido nem usado para marketing.",
 
             footer_text_1: "Consultoria Especialista · Receita · Finanças · Operações · Transformação",
             footer_rights: "Todos os direitos reservados.",
